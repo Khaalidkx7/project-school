@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Website</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+        header {
+            background: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .hero {
+            background: url('hero-image.jpg') no-repeat center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px black;
+            padding: 20px;
+            text-align: center;
+        }
+        .section {
+            padding: 40px;
+            background: white;
+            margin: 20px auto;
+            width: 90%;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .section img {
+            max-width: 100%;
+        }
+        form input, form select {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            padding: 12px 20px;
+            background: #0055a5;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #003f7d;
+        }
+        .footer {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                height: 200px;
+                font-size: 1.5rem;
+            }
+            .section {
+                width: 95%;
+            }
+        }
+        @media (max-width: 480px) {
+            .hero {
+                height: 150px;
+                font-size: 1.2rem;
+            }
+            header h1 {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header style="position: sticky; top: 0; z-index: 999;">
+        <h1>My School Website</h1>
+     
+    </header>
+
+    <section id="home" class="section">
+        <h2>School Overview</h2>
+        <img src="school.jpg" alt="School Photo" style="width:100%; border-radius:10px; margin-top:10px;" />
+        <p>We provide the best learning environment with modern facilities.</p>
+    </section>
+
+    <div class="hero">
+        <h2>Welcome to Our School</h2>
+    </div>
+
+    <div class="section" id="about">
+        <h2>About Us</h2>
+        <img src="maktabad.jpg" alt="About Image" style="width:100%; border-radius:10px; margin-top:10px;" />
+        <p>Our school provides modern education with qualified teachers and advanced learning techniques.</p>
+    </div>
+
+    <div class="section" id="courses">
+        <h2>Courses</h2>
+        <img src="macalin.jpg" alt="Courses Image" style="width:100%; border-radius:10px; margin-top:10px;" />
+        <ul>
+            <li>Mathematics</li>
+            <li>English</li>
+            <li>Science</li>
+            <li>Computer Studies</li>
+        </ul>
+    </div>
+
+    <div class="section" id="admission">
+        <h2>Admission</h2>
+        <p>Registration is open throughout the year. Join us and start learning today!</p>
+    </div>
+
+    <div class="section" id="admin">
+        <h2>Administration</h2>
+        <img src="barasho.jpg" alt="Administration" style="width:100%; border-radius:10px; margin-top:10px;" />
+        <p>Meet our school leadership team dedicated to student success.</p>
+    </div>
+
+    <div class="section" id="contact">
+        <h2>Contact Us</h2>
+        <img src="arday.jpg" alt="Contact" style="width:100%; border-radius:10px; margin-top:10px;" />
+        <p>Phone: +252 612 345 678</p>
+        <p>Email: info@myschool.com</p>
+    </div>
+    <section id="gallery" class="section">
+        <h2>Gallery</h2>
+        <img src="1.jpg" style="width:32%; border-radius:10px;" />
+        <img src="2.jpg" style="width:32%; border-radius:10px;" />
+        <img src="1.jpg" style="width:32%; border-radius:10px;" />
+    </section>
+
+    <section id="teachers" class="section">
+        <h2>Our Teachers</h2>
+        <img src="teach.jpg" style="width:100%; border-radius:10px; margin-bottom:10px;" />
+        <p>We have qualified and experienced teachers dedicated to student success.</p>
+    </section>
+
+    <section id="registration" class="section">
+        <h2>Online Registration</h2>
+        <form>
+            <label>Full Name</label><br>
+            <input type="text" placeholder="Enter Full Name" /><br>
+
+            <label>Mother Name</label><br>
+            <input type="text" placeholder="Enter Mother's Name" /><br>
+
+            <label>Village</label><br>
+            <input type="text" placeholder="Enter Village" /><br>
+
+            <label>Email (Gmail)</label><br>
+            <input type="email" placeholder="Enter Gmail" /><br>
+
+            <label>Password</label><br>
+            <input type="password" placeholder="Enter Password" /><br>
+
+            <label>Phone Number</label><br>
+            <input type="text" placeholder="Enter Phone Number" /><br>
+
+            <label>Parent Number</label><br>
+            <input type="text" placeholder="Parent Contact Number" /><br>
+
+            <label>Single or Married</label><br>
+            <select>
+                <option>Single</option>
+                <option>Married</option>
+            </select><br><br>
+
+            <button>Submit Registration</button>
+        </form>
+    </section>
+
+    <section id="timetable" class="section">
+        <h2>Timetable</h2>
+        <img src="time.jpg" style="width:100%; border-radius:10px;" />
+    </section>
+
+    <section id="results" class="section">
+        <h2>Student Results</h2>
+        <p>Enter your Student ID to view results:</p>
+        <form>
+            <label>Student ID</label><br>
+            <input type="text" placeholder="Enter Student ID" /><br>
+            <button>Check Result</button>
+        </form>
+        <p style="margin-top:15px; font-size:14px; color:#555;">(* This feature will require backend or spreadsheet integration later.)</p>
+    </section>
+
+    <div class="footer">
+        <p>© 2025 My School Learning Center. All Rights Reserved.</p>
+    </div>
+
+</body>
+</html>
